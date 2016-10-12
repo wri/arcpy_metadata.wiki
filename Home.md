@@ -1,1 +1,1 @@
-Welcome to the arcpy_metadata wiki!
+Extra advice on arcpy_metadata, here is some on how to install it.
